@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Akwasi Asare</h1>
+<h1 align="center">Hi 👋, I'm Nana Akwasi Asare</h1>
 <h3 align="center">Machine Learning & AI Research Engineer focused on Medical AI and Natural Language Processing</h3>
 
 <p align="center">
