@@ -10,7 +10,7 @@
 - 🎓 **Google Scholar:** [Akwasi Asare](https://scholar.google.com/citations?user=o8sZU4cAAAAJ&hl=en)
 - 🧪 **ResearchGate:** [Akwasi Asare](https://www.researchgate.net/profile/Akwasi-Asare)
 - 📝 I write about tech and research on [Medium](https://medium.com/@nanaasare_72121)
-- 📫 Reach me at: **nasare34@yahoo.com**
+- 📫 Reach me at: **nasare34 at yahoo dot com**
 - 😄 Fun fact: I laugh at my own jokes a lot!
 
 ## 🧠 Research Interests
